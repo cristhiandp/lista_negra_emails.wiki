@@ -49,12 +49,12 @@ Este servicio permite agregar un correo electrónico a la lista negra global de 
   <tr>
     <td>201</td>
     <td>El correo se ha añadido con éxito a la lista negra.</td>
-    <td><code>{ "message": "Correo bloqueado con éxito" }</code></td>
+    <td><code>{ "message": "El correo ha sido bloqueado con éxito" }</code></td>
   </tr>
   <tr>
     <td>400</td>
     <td>Alguno de los campos no está presente o tiene un formato no válido.</td>
-    <td><code>{ "message": "Solicitud inválida", "errors": { ... } }</code></td>
+    <td><code>{ "message": "Solicitud invalida", "errors": { ... } }</code></td>
   </tr>
   <tr>
     <td>401</td>
