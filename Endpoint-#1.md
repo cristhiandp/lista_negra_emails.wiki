@@ -2,7 +2,7 @@
 
 Este servicio permite agregar un correo electrónico a la lista negra global de la organización.
 
-## 1. Creación de emails en blacklist
+## Creación de emails en blacklist
 
 <table>
   <tr>
@@ -38,7 +38,7 @@ Este servicio permite agregar un correo electrónico a la lista negra global de 
   </tr>
 </table>
 
-## 2. Respuestas
+## Respuestas
 
 <table>
   <tr>
@@ -63,7 +63,7 @@ Este servicio permite agregar un correo electrónico a la lista negra global de 
   </tr>
 </table>
 
-## 3. Notas generales
+## Notas generales
 
 <ul>
   <li>Este endpoint requiere autenticación con un token Bearer.</li>
