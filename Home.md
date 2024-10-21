@@ -11,5 +11,5 @@
 *  [Endpoint 2 - Get](https://github.com/cristhiandp/lista_negra_emails/wiki/Endpoint-2)    
 *  [ReadMe](https://github.com/cristhiandp/lista_negra_emails/wiki/ReadMe)  
 *  [Documentación de servicios en Postman](https://documenter.getpostman.com/view/4604238/2sAXxY2Tci)  
-*  [Video de sustentación](https://drive.google.com/file/d/1vBO1bgeCjCINAAkApxCHFFd3yGykdKtr/view?usp=sharing)  
-*  [Documento de despliegue AWS.pdf](https://github.com/user-attachments/files/17455060/Documento.de.despliegue.AWS.pdf)
+*  [Video de sustentación]()  
+*  [Documento de despliegue AWS .pdf](https://github.com/user-attachments/files/17455074/Documento.de.despliegue.AWS.1.pdf)
