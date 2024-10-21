@@ -1,3 +1,12 @@
+Entrega #1 DevOps
+
+| Nombre  | Correo  | Usuario Git  |  
+|---|---|---|
+| Jorge Ivan Puyo  | ji.puyo@uniandes.edu.co  | JorgeIvanPuyo |  
+| César Forero  | jc.foreroo1@uniandes.edu.co  | JulioCesarForero |  
+| Cristhian Delgado  | cdelgado@uniandes.edu.co  | cristhiandp  |  
+| Fernando Copete  | jf.copete@uniandes.edu.co  | jfcopete  |  
+
 *  [Endpoint 1 - Post](https://github.com/cristhiandp/lista_negra_emails/wiki/Endpoint-%231)  
 *  [Endpoint 2 - Get](https://github.com/cristhiandp/lista_negra_emails/wiki/Endpoint-2)    
 *  [ReadMe](https://github.com/cristhiandp/lista_negra_emails/wiki/ReadMe)  
