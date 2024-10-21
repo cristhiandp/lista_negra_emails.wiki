@@ -2,6 +2,8 @@
 
 Este es un proyecto desarrollado para la maestría en arquitectura de software. La aplicación permite la gestión de una lista negra de correos electrónicos, utilizando Flask y Postgres para el backend, con autenticación basada en JWT.
 
+*Documentacion:* [Link](https://documenter.getpostman.com/view/4604238/2sAXxY2Tci)
+
 ## Descripción del Proyecto
 
 La aplicación ofrece dos endpoints principales:
