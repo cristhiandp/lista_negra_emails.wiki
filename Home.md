@@ -16,3 +16,10 @@
 *  [Video de sustentación]()  
 *  [Documento de despliegue AWS .pdf](https://github.com/user-attachments/files/17455074/Documento.de.despliegue.AWS.1.pdf)
 ---
+### Entrega #2
+
+* [Endpoint de Conexión]  (http://entrega3-env.eba-zet7qwtt.us-east-2.elasticbeanstalk.com/)
+* [Video de sustentación Semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/jf_copete_uniandes_edu_co/EZY8rurpu2RHicHOealdaoEB8Jhp0VcbsYwzRSB9da4x1g?e=AxMI12) 
+* [Proyecto 1 entrega 2 – Documento.pdf](https://github.com/user-attachments/files/17613259/Proyecto.1.entrega.2.Documento.pdf)
+
+
